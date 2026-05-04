@@ -1,0 +1,5 @@
+{
+  "name": "Key2CSV Mapper",
+  "description": "A high-performance React application that maps numeric keys (1-5) to letters (A-E) and spacebar to whitespace, generating a horizontal CSV sequence with real-time visualization.",
+  "requestFramePermissions": []
+}
